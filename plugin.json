@@ -1,0 +1,17 @@
+{
+  "name": "vn-thu-tuc-giay-phep-moi-truong",
+  "displayName": "Lập Hồ sơ Đăng ký Môi trường và Xin Cấp Giấy phép Môi trường Doanh nghiệp",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-thu-tuc-giay-phep-moi-truong",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập Hồ sơ Đăng ký Môi trường và Xin Cấp Giấy phép Môi trường Doanh nghiệp - phân loại dự án đầu tư theo Luật Bảo vệ môi trường 2020 để lập hồ sơ Đăng | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-thu-tuc-giay-phep-moi-truong cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-thu-tuc-giay-phep-moi-truong"
+  ]
+}
